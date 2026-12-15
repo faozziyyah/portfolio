@@ -9,6 +9,20 @@ export default function About() {
 
   const experiences = [
     {
+      role: "Full-stack Developer",
+      company: "EventPark Africa",
+      period: "November 2025 – March 2026",
+      employment: "Full-time · Remote",
+      points: [
+        "Worked across Customer, Vendor, and Backoffice applications, contributing to a multi-platform event technology ecosystem.",
+        "Delivered end-to-end features by implementing interface and user-experience requirements, integrating backend APIs, and connecting frontend workflows to business logic.",
+        "Diagnosed and resolved application bugs, API integration issues, and functional defects, contributing to platform stability and reliability.",
+        "Participated in CI/CD and deployment processes, supporting automated and consistent delivery of application updates.",
+        "Collaborated with developers, product teams, and other stakeholders using Agile methodologies to plan, implement, test, and deliver features iteratively.",
+        "Contributed to application testing, debugging, maintenance, and continuous improvement across multiple interconnected products."
+      ]
+    },
+    {
       role: "Senior FullStack Engineer",
       company: "XpressAccessData Solutions",
       period: "June 2024 – Present",
@@ -64,6 +78,39 @@ export default function About() {
       title: "BNSc in Nursing Science",
       institution: "Olabisi Onabanjo University, Ago-Iwoye, Nigeria",
       period: "October 2014 – November 2019"
+    }
+  ];
+
+  const certifications = [
+    {
+      title: "AI in Clinical Practice",
+      institution: "Africa Digital Health Academy",
+      period: "November 2026"
+    },
+    {
+      title: "Digital Health Foundations",
+      institution: "Africa Digital Health Academy",
+      period: "August 2026"
+    },
+    {
+      title: "Meta Back-End Developer Professional Certificate",
+      institution: "Meta via Coursera",
+      period: "October 2023"
+    },
+    {
+      title: "Full-Stack Development Training",
+      institution: "Ingressive for Good and Zuri",
+      period: "August 2022"
+    },
+    {
+      title: "micro1 Certification",
+      institution: "micro1",
+      period: ""
+    },
+    {
+      title: "Jobberman Soft-Skills Training",
+      institution: "Jobberman Nigeria",
+      period: "March 2021"
     }
   ];
 
@@ -144,6 +191,9 @@ export default function About() {
                   <div>
                     <h3 className="text-xl font-bold text-white">{exp.role}</h3>
                     <span className="text-indigo-400 font-medium text-sm">{exp.company}</span>
+                    {exp.employment && (
+                      <span className="block text-slate-500 text-xs mt-1">{exp.employment}</span>
+                    )}
                   </div>
                   <span className="px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/10 border border-indigo-500/30 text-cyan-300 code-font">
                     {exp.period}
@@ -193,12 +243,26 @@ export default function About() {
             <h2 className="text-3xl font-bold text-white">Education & Certifications</h2>
           </div>
 
+          <h3 className="text-xl font-bold text-slate-200">Education</h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {education.map((edu, idx) => (
               <div key={idx} className="glass-card rounded-2xl p-6 border border-slate-800 space-y-2">
                 <span className="text-xs text-indigo-400 code-font font-semibold">{edu.period}</span>
                 <h3 className="text-lg font-bold text-white">{edu.title}</h3>
                 <p className="text-sm text-slate-400">{edu.institution}</p>
+              </div>
+            ))}
+          </div>
+
+          <h3 className="text-xl font-bold text-slate-200 pt-4">Certifications & Training</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {certifications.map((cert, idx) => (
+              <div key={idx} className="glass-card rounded-2xl p-6 border border-slate-800 space-y-2">
+                {cert.period && (
+                  <span className="text-xs text-indigo-400 code-font font-semibold">{cert.period}</span>
+                )}
+                <h3 className="text-lg font-bold text-white">{cert.title}</h3>
+                <p className="text-sm text-slate-400">{cert.institution}</p>
               </div>
             ))}
           </div>

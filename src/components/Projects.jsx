@@ -5,6 +5,27 @@ import LaunchIcon from '@mui/icons-material/Launch';
 
 const projectsList = [
   {
+    title: "ZPAY MFB Sales Application",
+    description: "Sales application developed for ZPAY MFB, supporting customer-facing sales workflows and commercial operations.",
+    tags: ["MFB", "Sales Platform", "Web Application"],
+    repolink: "https://github.com/faozziyyah/zpay-mfb-sales-app",
+    livelink: "https://zpay-mfb-sales-app.vercel.app/",
+  },
+  {
+    title: "Zigo Partner Web",
+    description: "Partner-facing web application for Zigo's operational ecosystem, providing a dedicated portal for partner workflows.",
+    tags: ["Partner Portal", "Web Application"],
+    repolink: "https://github.com/faozziyyah/zigo-partner-web",
+    livelink: "https://partner.zigo.ng/",
+  },
+  {
+    title: "Zigo Admin",
+    description: "Frontend for Zigo's administrative platform, designed to support internal operations and platform management.",
+    tags: ["Admin Dashboard", "Frontend", "Web Application"],
+    repolink: "#",
+    livelink: "https://zigo-admin.onrender.com/overview",
+  },
+  {
     title: "i-eSchool Web Portal",
     description: "Modern multi-portal school management platform for management, tutors, and parents featuring React, TypeScript, Fastify, PostgreSQL, GoCardless payments, and Microsoft Teams integration.",
     tags: ["React", "TypeScript", "Fastify", "PostgreSQL", "MS Teams", "GoCardless"],
@@ -39,13 +60,6 @@ const projectsList = [
     repolink: "https://github.com/faozziyyah/django-blog-app",
     livelink: "#",
   },
-  {
-    title: "Scissors — URL Shortener",
-    description: "URL shortener and QR code generator backend service built with Flask and Python.",
-    tags: ["Flask", "Python", "REST API", "QR Code"],
-    repolink: "https://github.com/faozziyyah/url-shortener",
-    livelink: "#",
-  }
 ];
 
 export default function Projects() {
@@ -73,9 +87,11 @@ export default function Projects() {
                     Project 0{idx + 1}
                   </span>
                   <div className="flex items-center gap-3 text-slate-400">
-                    <a href={project.repolink} target="_blank" rel="noreferrer" className="hover:text-white transition-colors" title="Repository">
-                      <GitHubIcon fontSize="small" />
-                    </a>
+                    {project.repolink !== "#" && (
+                      <a href={project.repolink} target="_blank" rel="noreferrer" className="hover:text-white transition-colors" title="Repository">
+                        <GitHubIcon fontSize="small" />
+                      </a>
+                    )}
                     {project.livelink !== "#" && (
                       <a href={project.livelink} target="_blank" rel="noreferrer" className="hover:text-cyan-400 transition-colors" title="Live Preview">
                         <LaunchIcon fontSize="small" />
@@ -98,9 +114,13 @@ export default function Projects() {
                 </div>
 
                 <div className="flex items-center justify-between text-xs font-semibold pt-2">
-                  <a href={project.repolink} target="_blank" rel="noreferrer" className="text-slate-300 hover:text-white flex items-center gap-1">
-                    <GitHubIcon fontSize="inherit" /> Code Repo
-                  </a>
+                  {project.repolink !== "#" ? (
+                    <a href={project.repolink} target="_blank" rel="noreferrer" className="text-slate-300 hover:text-white flex items-center gap-1">
+                      <GitHubIcon fontSize="inherit" /> Code Repo
+                    </a>
+                  ) : (
+                    <span className="text-slate-500">Private / Internal</span>
+                  )}
                   {project.livelink !== "#" ? (
                     <a href={project.livelink} target="_blank" rel="noreferrer" className="text-cyan-400 hover:underline flex items-center gap-1">
                       Live Demo <LaunchIcon fontSize="inherit" />

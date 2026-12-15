@@ -14,22 +14,22 @@ export default function IndexPage() {
 
   const featuredProjects = [
     {
-      title: "i-eSchool Web Portal",
-      desc: "Multi-portal school management system for management, tutors, and parents with React, TypeScript, Fastify, PostgreSQL, GoCardless, & MS Teams.",
-      tags: ["React", "TypeScript", "Fastify", "PostgreSQL"],
-      link: "https://github.com/faozziyyah"
+      title: "ZPAY MFB Sales Application",
+      desc: "A sales application for ZPAY MFB supporting customer-facing sales workflows and commercial operations.",
+      tags: ["Sales Platform", "Web Application"],
+      link: "https://zpay-mfb-sales-app.vercel.app/"
     },
     {
-      title: "SDProctor",
-      desc: "Full-stack exam proctoring platform integrated with React.js and Django REST APIs.",
-      tags: ["React", "Django", "Python", "REST APIs"],
-      link: "https://github.com/faozziyyah/sdproctor"
+      title: "Zigo Partner Web",
+      desc: "A partner-facing web portal for Zigo's operational ecosystem.",
+      tags: ["Partner Portal", "Web Application"],
+      link: "https://partner.zigo.ng/"
     },
     {
-      title: "Pizzon",
-      desc: "Full-stack online pizza ordering web application with Next.js and MongoDB integration.",
-      tags: ["Next.js", "MongoDB", "Tailwind", "React"],
-      link: "https://pizzon-alpha.vercel.app/"
+      title: "Zigo Admin",
+      desc: "Frontend for Zigo's administrative platform supporting internal operations and platform management.",
+      tags: ["Admin Dashboard", "Frontend"],
+      link: "https://zigo-admin.onrender.com/overview"
     }
   ];
 
